@@ -1,0 +1,80 @@
+{
+  "project": "InTimeRS",
+  "paper": "https://arxiv.org/abs/2612.12901",
+  "contributor": {
+    "name": "Linge Li",
+    "github": "LindaLi113",
+    "contribution": "李林格负责算法实现与论文撰写。"
+  },
+  "source_archive": {
+    "path": "code-and-data.zip",
+    "sha256": "e7b49c523536525d654d124abafeb2726abdad4d3fba57a481ca09897b7bb51e"
+  },
+  "source_files": [
+    {
+      "path": "src/intimers/__init__.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/__init__.py",
+      "sha256": "4e8b4f80f96201ae9fd8d907451865bfed9b6fe170df3f4a325556262abcceed"
+    },
+    {
+      "path": "src/intimers/checkpoint_front_recorder.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/checkpoint_front_recorder.py",
+      "sha256": "5240332bf999b6ef1f6a42f94c158d0ae97377c7f0c0480ad653e862686fc2be"
+    },
+    {
+      "path": "src/intimers/contextual_controller.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/contextual_controller.py",
+      "sha256": "f9d24e883839f63381bc786c4411f086b2d0a4bea0f38c7f394ccefbfe1ce27d"
+    },
+    {
+      "path": "src/intimers/contextual_search.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/contextual_search.py",
+      "sha256": "90365ab89a74fc7d72e7dcbc3acb8dbfdf7e4688e6765452f81c628db3330780"
+    },
+    {
+      "path": "src/intimers/coverage_io.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/coverage_io.py",
+      "sha256": "b678b600a013caa7f3e97371d23c0bc36955e6155f28af6a89bfe697277b2120"
+    },
+    {
+      "path": "src/intimers/experiment_contracts.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/experiment_contracts.py",
+      "sha256": "17b4e4d8dfc0f61afbf56c643d90ce0877443a588ada4818ce0f10a6d798cbdb"
+    },
+    {
+      "path": "src/intimers/front_artifacts.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/front_artifacts.py",
+      "sha256": "24d7376b1672aff32b10a99e7b59f2790dc3e7813a562c6873006df3b9260741"
+    },
+    {
+      "path": "src/intimers/front_evolution.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/front_evolution.py",
+      "sha256": "3dfbe65db193c56416bf465ef142e82e10ae935d3766ff602f6d15158819ae1e"
+    },
+    {
+      "path": "src/intimers/quality_first_selector.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/quality_first_selector.py",
+      "sha256": "e98c0fc609419555af00a069ea2a18d7cc41e2024d820a9af9e1bb4efe1f5874"
+    },
+    {
+      "path": "src/intimers/risk_diversity_selector.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/risk_diversity_selector.py",
+      "sha256": "9cfc8ac09231f7a9bce9d10cb8de86c7b92ccb044bca8439f829e22383249f2e"
+    },
+    {
+      "path": "src/intimers/runner.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/runner.py",
+      "sha256": "1350062ac7792fc5950aa76a5fbec625315ab0bf5f55484c8fb45ee7dc9d89bf"
+    },
+    {
+      "path": "src/intimers/search_adapter.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/search_adapter.py",
+      "sha256": "5a0c11afd3084f85d5b6a15111cb1931622e8c9a47024527c5f1178b93dfa3f5"
+    },
+    {
+      "path": "src/intimers/search_primitives.py",
+      "archive_path": "Code_and_Data_Supplement/src/intimers/search_primitives.py",
+      "sha256": "b30f25acb79cf9bce3c46fef286b86fd4ebcfc841f52d5a17635f0b73e7e45c0"
+    }
+  ]
+}

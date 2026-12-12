@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+type: software
+title: InTimeRS
+authors:
+  - family-names: Li
+    given-names: Linge
+  - family-names: Cheng
+    given-names: Xuejun
+  - family-names: Kong
+    given-names: Fanshuang
+  - family-names: Weng
+    given-names: Ningquan
+preferred-citation:
+  type: article
+  title: "Good Solutions Are Not Always Worth Expanding: Beyond Current-Front Selection in Pareto Rule-Set Search"
+  authors:
+    - family-names: Li
+      given-names: Linge
+    - family-names: Cheng
+      given-names: Xuejun
+    - family-names: Kong
+      given-names: Fanshuang
+    - family-names: Weng
+      given-names: Ningquan
+  year: 2026
+  url: "https://arxiv.org/abs/2612.12901"
