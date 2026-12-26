@@ -1,7 +1,7 @@
 # Data attribution and transformation notes
 
-This archive distributes compact derived coverage maps, not raw feature
-matrices. Each bundle preserves only split-local row coverage for the frozen
+These notices document the original research archive. It contains compact
+derived coverage maps. Raw feature matrices were excluded. Each bundle preserves only split-local row coverage for the frozen
 500-rule pool, positive-row indices, and provenance hashes. Users must retain
 the source attribution and applicable terms when redistributing derivatives.
 
@@ -20,6 +20,5 @@ against a train-fitted rule pool, and converted to ordered Roaring coverage
 bitmaps. No transaction feature value, timestamp, cardholder field, or raw row
 is included.
 
-The authors provide this artifact for anonymous scientific evaluation. This
-notice records the frozen workspace metadata and is not legal advice; submitters
-should retain the original dataset notices required by the source terms.
+These records reflect the metadata at the time of the original release.
+Retain the original dataset notices required by the source terms.
