@@ -1,4 +1,4 @@
-<img width="100%" src="assets/rulebook.gif" alt="InTimeRS · AAAI 2027 Main Track · Adding the same rule reverses the lead, from 39 vs 25 to 46 vs 50 true positives.">
+<img width="100%" src="https://lindali113.github.io/LindaLi113/art/rulebook.gif" alt="InTimeRS · AAAI 2027 Main Track · Adding the same rule reverses the lead, from 39 vs 25 to 46 vs 50 true positives.">
 
 ## Good Solutions Are Not Always Worth Expanding: Beyond Current-Front Selection in Pareto Rule-Set Search
 
@@ -26,7 +26,7 @@ InTimeRS 将最终保留的解与下一步允许扩展的候选分开选择。[�
 
 In the Australian training block from [Fig. 1(c–d)](paper.pdf), a case counts as positive if **any** selected rule matches it. The new rule *q* matches 25 positive cases. A already covers 18 of them. B covers none of them.
 
-<a href="https://lindali113.github.io/LindaLi113/intimers.html"><img width="100%" src="assets/coverage.gif" alt="Each row shows the 25 positive cases matched by q. A gains 7 and B gains 25. Each gains one false positive."></a>
+<a href="https://lindali113.github.io/LindaLi113/intimers.html"><img width="100%" src="https://lindali113.github.io/LindaLi113/art/coverage.gif" alt="Each row shows the 25 positive cases matched by q. A gains 7 and B gains 25. Each gains one false positive."></a>
 
 | Starting rule | Before · precision / recall | After adding *q* · precision / recall |
 | :--- | :--- | :--- |
@@ -51,7 +51,7 @@ The demo uses aggregate counts from the paper’s 18-rule block, with 441 cases 
 
 **Test results.** Across five methods, InTimeRS has the highest mean test hypervolume (HV) on all six datasets in [Table 2](paper.pdf). Higher HV means the precision–recall front covers more area relative to the origin.
 
-<img width="100%" src="assets/trials.png" alt="InTimeRS wins 24 of 30 paired trials against PORS-HVC-k10. It wins 4 on Fraud, 5 on Bank, 4 on Australian, 4 on German, 5 on MAGIC and 2 on QSAR.">
+<img width="100%" src="https://lindali113.github.io/LindaLi113/art/trials.png" alt="InTimeRS wins 24 of 30 paired trials against PORS-HVC-k10. It wins 4 on Fraud, 5 on Bank, 4 on Australian, 4 on German, 5 on MAGIC and 2 on QSAR.">
 
 QSAR illustrates why the two summaries differ. InTimeRS wins only **2 of 5** trials there but has a higher mean. Across the six dataset means, the paired Wilcoxon comparison with PORS gives a Holm-adjusted *p* = 0.125 (§6.1).
 
