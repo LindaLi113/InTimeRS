@@ -2,9 +2,7 @@
 
 ## Good Solutions Are Not Always Worth Expanding: Beyond Current-Front Selection in Pareto Rule-Set Search
 
-[**Linge Li**](https://github.com/LindaLi113), Xuejun Cheng, Fanshuang Kong, Ningquan Weng
-
-**AAAI 2027 Main Track**　·　[Paper](paper.pdf)　·　[arXiv](https://arxiv.org/abs/2612.12901)　·　[Cite](CITATION.cff)　·　[Play the demo ↗](https://lindali113.github.io/LindaLi113/intimers.html)
+**AAAI 2027 Main Track**　·　[Paper & authors](paper.pdf)　·　[arXiv](https://arxiv.org/abs/2612.12901)　·　[Cite](CITATION.cff)　·　[Play the demo ↗](https://lindali113.github.io/LindaLi113/intimers.html)
 
 *You can put a supper notice at the market or by the ferry. The innkeeper will put up one more at the town gate. Where would you put yours?*
 
@@ -30,6 +28,6 @@ InTimeRS separates two decisions. Which solutions should we keep? Which ones sho
 
 ### Project materials
 
-This branch contains the paper and a [standalone teaching demo](demo/intimers.html). It does not include the experimental implementation, data bundles or run logs. For questions about research materials, [open an issue](https://github.com/LindaLi113/InTimeRS/issues).
+This branch contains the paper and a [standalone teaching demo](demo/intimers.html). It does not include the experimental implementation, data bundles or run logs. For questions about research materials, use the Issues tab.
 
-[Algorithm implementation and paper writing by Linge Li](PROVENANCE.md) · [Software license](LICENSE) · [Data attribution](DATA_LICENSES.md) · [Paper checksum](SHA256SUMS)
+[Author contributions](PROVENANCE.md) · [Software license](LICENSE) · [Data attribution](DATA_LICENSES.md) · [Paper checksum](SHA256SUMS)
